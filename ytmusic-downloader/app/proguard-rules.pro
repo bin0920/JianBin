@@ -1,0 +1,4 @@
+-keep class org.schabi.newpipe.extractor.** { *; }
+-keep class com.arthenica.ffmpegkit.** { *; }
+-dontwarn org.mozilla.**
+-dontwarn rhino.**
